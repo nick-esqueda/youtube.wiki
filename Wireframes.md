@@ -71,3 +71,7 @@
 ## Channel page 'about' tab
 ![image](https://user-images.githubusercontent.com/93935486/162847088-2420bf7e-82d0-4df6-8957-0fa16ebc69b1.png)
 <hr>
+
+## Channel search
+![image](https://user-images.githubusercontent.com/93935486/162847906-36c328f8-1f6a-4250-ad5c-cb5119828b35.png)
+
