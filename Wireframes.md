@@ -1,4 +1,4 @@
-## These are relevant screenshots of YouTube.com that will be used for reference in the creation of this YouTube clone.
+### These are relevant screenshots of YouTube.com that will be used for reference in the creation of this YouTube clone.
 
 # Home Page
 ## Top of the home page
