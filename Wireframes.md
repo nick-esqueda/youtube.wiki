@@ -28,6 +28,10 @@
 
 
 # Sidebar/Header
+## Sidebar closed on home page
+![image](https://user-images.githubusercontent.com/93935486/162846140-d0dae3a6-b09c-4d26-a072-6fb610cb1fbb.png)
+<hr>
+
 ## Sidebar on the video page (click icon to open)
 ![image](https://user-images.githubusercontent.com/93935486/162837934-e613e2ed-9067-4e71-8c04-47126ebdf13f.png)
 <hr>
@@ -48,4 +52,22 @@
 
 ## Search results page
 ![image](https://user-images.githubusercontent.com/93935486/162839814-a48253b1-4a83-4830-b1db-df22c9e732df.png)
+<hr>
+
+
+# Channels
+## Channel page example 1
+![image](https://user-images.githubusercontent.com/93935486/162846759-001b72c6-5608-4dfd-a6c1-e69c86c1420a.png)
+<hr>
+
+## Channel page example 2
+![image](https://user-images.githubusercontent.com/93935486/162847319-f7f99c39-c8dc-4e61-9a6e-3975df3dd5f1.png)
+<hr>
+
+## Channel page 'videos' tab
+![image](https://user-images.githubusercontent.com/93935486/162847009-8c89eea2-8ffe-44a9-a6bc-8a9b79b75848.png)
+<hr>
+
+## Channel page 'about' tab
+![image](https://user-images.githubusercontent.com/93935486/162847088-2420bf7e-82d0-4df6-8957-0fa16ebc69b1.png)
 <hr>
