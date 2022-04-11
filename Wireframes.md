@@ -27,6 +27,22 @@
 <hr>
 
 
+# Video upload
+## Upload page
+![image](https://user-images.githubusercontent.com/93935486/162848370-cbbd9f0a-1752-433f-b9ce-3946f1aba428.png)
+<hr>
+
+## During upload
+![image](https://user-images.githubusercontent.com/93935486/162849176-de65ee2e-a9d9-4883-8bec-bf4034ef8233.png)
+<hr>
+
+## Deletion inside of YT Studio
+![image](https://user-images.githubusercontent.com/93935486/162850862-942a2131-0466-4e7c-b30b-a9305131e9a6.png)
+
+
+
+
+
 # Sidebar/Header
 ## Sidebar closed on home page
 ![image](https://user-images.githubusercontent.com/93935486/162846140-d0dae3a6-b09c-4d26-a072-6fb610cb1fbb.png)
