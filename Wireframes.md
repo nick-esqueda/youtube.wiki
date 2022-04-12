@@ -71,7 +71,7 @@
 <hr>
 
 
-# Channels
+# Channels/Users
 ## Channel page example 1
 ![image](https://user-images.githubusercontent.com/93935486/162846759-001b72c6-5608-4dfd-a6c1-e69c86c1420a.png)
 <hr>
@@ -90,4 +90,9 @@
 
 ## Channel search
 ![image](https://user-images.githubusercontent.com/93935486/162847906-36c328f8-1f6a-4250-ad5c-cb5119828b35.png)
+<hr>
+
+## Edit channel/user info
+![image](https://user-images.githubusercontent.com/93935486/162967546-77a357fd-1f9f-4421-8ac2-459251968c0f.png)
+
 
