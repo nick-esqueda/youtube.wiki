@@ -1,6 +1,6 @@
-Welcome to the wiki for my clone of YouTube!
+## Welcome to the wiki for this clone of YouTube!
 
-Click any one of the links below for more information:
+### Click any one of the links below for more information:
 
 [Backend API Routes](https://github.com/nick-esqueda/youtube/wiki/Backend-API-Routes)
 
