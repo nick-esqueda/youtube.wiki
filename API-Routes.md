@@ -1,12 +1,8 @@
 ## Auth
-_Unregistered users can create a channel_
-* `POST /signup`
-
-_Registered users can login to their channel_
-* `POST /login`
-
-_Logged in users can logout_
-* `POST /logout`
+_Unregistered users can create, log in, and log out of their channel_
+* `POST /signup` = Create a new channel
+* `POST /login` = Log in to their channel
+* `POST /logout` = Log out of their channel
 
 ## Channels
 _Users can view and update channel info_
