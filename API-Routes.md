@@ -30,17 +30,17 @@ _Users can create, view, edit, and delete comments_
 
 ## Video Likes/Dislikes
 _Users can like and dislike videos (as well as remove likes/dislikes)_
-* `POST /api/videos/:videoId/likes`
-* `POST /api/videos/:videoId/dislikes`
-* `DELETE /api/videos/:videoId/likes`
-* `DELETE /api/videos/:videoId/dislikes`
+* `POST /api/videos/:videoId/likes` = Like a video
+* `POST /api/videos/:videoId/dislikes` = Dislike a video
+* `DELETE /api/videos/:videoId/likes` = Remove a like from a video
+* `DELETE /api/videos/:videoId/dislikes` = Remove a dislike from a video
 
 ## Comment Likes/Dislikes
 _Users can like and dislike comments (as well as remove likes/dislikes)_
-* `POST /api/comment_likes/:commentId/likes`
-* `POST /api/comment_likes/:commentId/dislikes`
-* `DELETE /api/comment_likes/:commentId/likes`
-* `DELETE /api/comment_likes/:commentId/dislikes`
+* `POST /api/comment_likes/:commentId/likes` = Like a comment
+* `POST /api/comment_likes/:commentId/dislikes` = Dislike a comment
+* `DELETE /api/comment_likes/:commentId/likes` = Remove a like from a comment
+* `DELETE /api/comment_likes/:commentId/dislikes` = Remove a dislike from a comment
 
 ## Subscriptions
 _Users can subscribe and unsubscribe from channels_
@@ -49,7 +49,7 @@ _Users can subscribe and unsubscribe from channels_
 
 ## Search (bonus)
 _Users can search for channels and videos_
-* `GET /api/search/:query`
+* `GET /api/search/:query` = Search for a video or channel using a "query" string
 
 ## Replies (bonus)
 `TODO`
