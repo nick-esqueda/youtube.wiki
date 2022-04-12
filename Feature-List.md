@@ -7,5 +7,3 @@ Users can create a channel, sign in, or log in to that channel. Users can also l
 ## Video Likes/Dislikes
 ## Comment Likes/Dislikes
 ## Subscriptions
-
-Upcoming features:
