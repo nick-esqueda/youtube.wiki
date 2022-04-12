@@ -1,63 +1,55 @@
-## Users
-_Unregistered users can signup for an account_
+## Auth
+_Unregistered users can create a channel_
 * `POST /signup`
 
-_Registered users can login_
+_Registered users can login to their channel_
 * `POST /login`
 
 _Logged in users can logout_
 * `POST /logout`
 
-_Users can update their bios, profile pictures, first names, last names, and emails_
-* `GET /api/users/:userId`
-* `PUT /api/users/:userId`
+## Channels
+_Users can view and update channel info_
+* `GET /api/channels/:channelId` = Get a single channel and all of it's associated data (for the channel page)
+* `PUT /api/channels/:channelId` = Edit a channel's info
+## ??? Channel deletion to count as CRUD ???
 
-
-## Posts
-_Users can create, view, edit, and delete posts_
-
-* `GET /api/posts`
-* `GET /api/posts/:postId`
-* `POST /api/posts`
-* `PUT /api/posts/:postId`
-* `DELETE /api/posts/:postId`
+## Videos
+_Users can create, watch, edit, and delete videos_
+* `GET /api/videos/pages/:pageNum` = Get a paginated collection of videos (for the home page)
+* `GET /api/videos/:videoId` = Get a single video and it's associated data (for the video page)
+* `POST /api/videos` = Create a video
+* `PATCH /api/videos/:videoId` = Edit a video's title, description, and/or thumbnail
+* `DELETE /api/videos/:videoId` = Delete a video
 
 ## Comments
 _Users can create, view, edit, and delete comments_
+* `GET /api/users/:userId/comments` = Get all of a user's comments
+* `POST /api/videos/:videoId/comments` = Create a comment on a video
+* `PATCH /api/videos/:videoId/comments/:commentId` = Edit a comment
+* `DELETE /api/videos/:videoId/comments/:commentId` = Delete a comment
 
-* `GET /api/posts/:postId/comments`
-* `POST /api/posts/:postId/comments`
-* `PUT /api/posts/:postId/comments/:commentId`
-* `DELETE /api/posts/:postId/comments/:commentId`
+## Video Likes/Dislikes
+_Users can like and dislike videos (as well as remove likes/dislikes)_
+* `POST /api/videos/:videoId/likes`
+* `POST /api/videos/:videoId/dislikes`
+* `DELETE /api/videos/:videoId/likes`
+* `DELETE /api/videos/:videoId/dislikes`
 
-## Likes
-_Users can like and unlike posts_
-* `POST /api/posts/:postId/like` 
+## Comment Likes/Dislikes
+_Users can like and dislike comments (as well as remove likes/dislikes)_
+* `POST /api/comment_likes/:commentId/likes`
+* `POST /api/comment_likes/:commentId/dislikes`
+* `DELETE /api/comment_likes/:commentId/likes`
+* `DELETE /api/comment_likes/:commentId/dislikes`
 
-## Follows
-_Users can follow and unfollow other users_
-* `POST /api/follow` 
-
-## Direct Messages (bonus)
-_Users can send messages to other users or groups of users_
-
-### Threads (bonus)
-* `GET /api/threads`
-* `GET /api/threads/:threadId`
-* `POST /api/threads` 
-
-### Messages (bonus)
-* `GET /api/threads/:threadId/messages`
-* `POST /api/threads/:threadId/messages`
-
-## Hashtags (bonus)
-_Users can add hashtags to their posts_
-* `GET /api/posts/:postId/hashtags`
-* `POST /api/posts/:postId/hashtags`
-* `PUT /api/posts/:postId/hashtags/:hashtagId`
-* `DELETE /api/posts/:postId/hashtags/:hashtagId`
-
+## Subscriptions
+_Users can subscribe and unsubscribe from channels_
+* `POST /api/subscriptions/:channelId` = Subscribe to a channel
+* `DELETE /api/subscriptions/:channelId` = Unsubscribe from a channel
 
 ## Search (bonus)
-_Users can search other users, their tags, and posts_
-* `GET /api/search/:searchQuery`
+_Users can search for channels and videos_
+* `GET /api/search/:query`
+
+## Replies (bonus)
