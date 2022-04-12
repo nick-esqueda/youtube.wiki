@@ -7,3 +7,5 @@ Click any one of the links below for more information:
 [Wireframes](https://github.com/nick-esqueda/youtube/wiki/Wireframes)
 
 [Database Schema](https://github.com/nick-esqueda/youtube/wiki/Database-Schema)
+
+[Backend API Routes](https://github.com/nick-esqueda/youtube/wiki/API-Routes)
