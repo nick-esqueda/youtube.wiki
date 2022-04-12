@@ -12,7 +12,6 @@ _Logged in users can logout_
 _Users can view and update channel info_
 * `GET /api/channels/:channelId` = Get a single channel and all of it's associated data (for the channel page)
 * `PUT /api/channels/:channelId` = Edit a channel's info
-## ??? Channel deletion to count as CRUD ???
 
 ## Videos
 _Users can create, watch, edit, and delete videos_
@@ -53,4 +52,4 @@ _Users can search for channels and videos_
 * `GET /api/search/:query`
 
 ## Replies (bonus)
-_TODO_
+`TODO`
