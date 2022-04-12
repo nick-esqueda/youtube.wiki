@@ -7,8 +7,14 @@ Users can create a channel, sign in, or log in to that channel. Users can also l
 ## Videos
 * Users can upload a video with a title and description for other users to watch.
 * Users can edit their video's title and/or description.
-* users can delete their videos.
+* Users can delete their videos.
 ## Comments
+* Users can comment on videos for other users to see.
+* Users can edit or delete any comments that they've made.
 ## Video Likes/Dislikes
+* Users can like or dislike videos.
+* Users can see a count of how many likes a video has received.
 ## Comment Likes/Dislikes
+* Users can like or dislike comments.
+* Users can see a count of how many likes a comments has received.
 ## Subscriptions
