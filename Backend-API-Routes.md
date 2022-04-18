@@ -21,7 +21,7 @@ _Users can create, watch, edit, and delete videos_
 _Users can create, view, edit, and delete comments_
 * `GET /api/users/:userId/comments` = Get all of a user's comments
 * `POST /api/videos/:videoId/comments` = Create a comment on a video
-* `PATCH /api/videos/:videoId/comments/:commentId` = Edit a comment
+* `PUT /api/videos/:videoId/comments/:commentId` = Edit a comment
 * `DELETE /api/videos/:videoId/comments/:commentId` = Delete a comment
 
 ## Video Likes/Dislikes
