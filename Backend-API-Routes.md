@@ -7,7 +7,7 @@ _Unregistered users can create, log in, and log out of their channel_
 ## Channels
 _Users can view and update channel info_
 * `GET /api/channels/:channelId` = Get a single channel and all of it's associated data (for the channel page)
-* `PUT /api/channels/:channelId` = Edit a channel's info
+<!--* `PUT /api/channels/:channelId` = Edit a channel's info-->
 
 ## Videos
 _Users can create, watch, edit, and delete videos_
@@ -24,7 +24,7 @@ _Users can create, view, edit, and delete comments_
 * `PUT /api/videos/:videoId/comments/:commentId` = Edit a comment
 * `DELETE /api/videos/:videoId/comments/:commentId` = Delete a comment
 
-## Video Likes/Dislikes
+<!--## Video Likes/Dislikes
 _Users can like and dislike videos (as well as remove likes/dislikes)_
 * `POST /api/videos/:videoId/likes` = Like a video
 * `POST /api/videos/:videoId/dislikes` = Dislike a video
@@ -49,3 +49,4 @@ _Users can search for channels and videos_
 
 ## Replies (bonus)
 `TODO`
+-->
