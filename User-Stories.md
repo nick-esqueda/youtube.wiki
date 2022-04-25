@@ -16,7 +16,7 @@
 #### As an anonymous user
 * R: I want to be able to read other people's comments to see what they thought about the video.
 
-# Video Likes/Dislikes
+<!--# Video Likes/Dislikes
 #### As a logged in user...
 * C: I want to be able to like or dislike a video so that I can express how I feel about it.
 * R: I want to be able to see that I've liked or disliked a video, as well as see how many other people have liked the video.
@@ -39,3 +39,4 @@
 * D: I want to be able to unsubscribe from a channel so that I no longer receive updates from that channel.
 #### As an anonymous user...
 * R: I want to be able to see how many subscribers a YouTube channel has.
+-->
